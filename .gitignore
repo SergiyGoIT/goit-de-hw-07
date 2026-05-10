@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow-webserver.pid
+airflow/standalone_admin_password.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+
+# Temporary files
+*.tmp
+*.log
